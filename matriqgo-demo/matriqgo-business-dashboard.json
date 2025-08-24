@@ -1,0 +1,404 @@
+{
+  "dashboard": {
+    "id": null,
+    "uid": "matriqgo-business-dashboard",
+    "title": "MatriqGo Quality Assurance Dashboard",
+    "description": "Real-time component testing quality metrics - Executive Summary",
+    "tags": ["matriqgo", "quality", "business"],
+    "timezone": "browser",
+    "schemaVersion": 30,
+    "version": 1,
+    "refresh": "30s",
+    "time": {
+      "from": "now-30d",
+      "to": "now"
+    },
+    "panels": [
+      {
+        "id": 1,
+        "title": "Quality Score",
+        "description": "Overall component quality - Industry standard is 85%",
+        "type": "stat",
+        "gridPos": {"h": 8, "w": 4, "x": 0, "y": 0},
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Overall Pass Rate",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "thresholds"
+            },
+            "thresholds": {
+              "steps": [
+                {"color": "red", "value": 0},
+                {"color": "orange", "value": 70},
+                {"color": "yellow", "value": 85},
+                {"color": "green", "value": 90},
+                {"color": "dark-green", "value": 95}
+              ]
+            },
+            "unit": "percent",
+            "min": 0,
+            "max": 100,
+            "decimals": 1,
+            "mappings": []
+          }
+        },
+        "options": {
+          "colorMode": "background",
+          "graphMode": "none",
+          "justifyMode": "center",
+          "orientation": "horizontal",
+          "reduceOptions": {
+            "values": false,
+            "calcs": ["lastNotNull"],
+            "fields": ""
+          },
+          "textMode": "value_and_name"
+        }
+      },
+      {
+        "id": 2,
+        "title": "Components Tested Today",
+        "description": "Total components tested in the last 24 hours",
+        "type": "stat",
+        "gridPos": {"h": 8, "w": 4, "x": 4, "y": 0},
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Daily Component Volume",
+            "refId": "B"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "thresholds"
+            },
+            "thresholds": {
+              "steps": [
+                {"color": "blue", "value": 0},
+                {"color": "green", "value": 1000},
+                {"color": "super-light-green", "value": 5000}
+              ]
+            },
+            "unit": "short",
+            "decimals": 0
+          }
+        },
+        "options": {
+          "colorMode": "background",
+          "graphMode": "area",
+          "justifyMode": "center",
+          "textMode": "value_and_name"
+        }
+      },
+      {
+        "id": 3,
+        "title": "Lab Temperature",
+        "description": "Testing environment temperature (Optimal: 20-28Â°C)",
+        "type": "stat",
+        "gridPos": {"h": 8, "w": 4, "x": 8, "y": 0},
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Average Temperature",
+            "refId": "C"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "thresholds"
+            },
+            "thresholds": {
+              "steps": [
+                {"color": "purple", "value": 0},
+                {"color": "blue", "value": 15},
+                {"color": "green", "value": 20},
+                {"color": "yellow", "value": 28},
+                {"color": "red", "value": 32}
+              ]
+            },
+            "unit": "celsius",
+            "decimals": 1
+          }
+        },
+        "options": {
+          "colorMode": "background",
+          "textMode": "value_and_name"
+        }
+      },
+      {
+        "id": 4,
+        "title": "MatriqGo Status",
+        "type": "text",
+        "gridPos": {"h": 8, "w": 12, "x": 12, "y": 0},
+        "options": {
+          "content": "# ðŸ§ª MatriqGo Testing Lab - Live Status\n\n**Current Status:** âœ… **OPERATIONAL**  \n**Last Updated:** Real-time monitoring  \n**Testing Capacity:** 10,000+ components/day  \n\n---\n\n## ðŸŽ¯ Why MatriqGo?\nâœ… **Zero-MOQ Policy** - Buy 1 piece or 1,000  \nðŸ§ª **Individual Testing** - Every component verified  \nðŸ“Š **Real-time Data** - Live quality metrics  \nðŸ­ **Supplier Transparency** - Compare quality scores  \nðŸ“ˆ **90%+ Pass Rate** - Industry-leading quality  \n\n**ðŸ“ž Contact:** demo@matriqgo.com | **ðŸŒ API:** http://localhost:8080/stats",
+          "mode": "markdown"
+        }
+      },
+      {
+        "id": 5,
+        "title": "ðŸ“ˆ 30-Day Quality Trend",
+        "description": "Component pass rate over the last 30 days - Shows quality consistency",
+        "type": "timeseries",
+        "gridPos": {"h": 10, "w": 12, "x": 0, "y": 8},
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Overall Pass Rate",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "palette-classic"
+            },
+            "custom": {
+              "drawStyle": "line",
+              "lineInterpolation": "smooth",
+              "lineWidth": 3,
+              "fillOpacity": 20,
+              "gradientMode": "opacity"
+            },
+            "unit": "percent",
+            "min": 85,
+            "max": 100,
+            "decimals": 1,
+            "thresholds": {
+              "steps": [
+                {"color": "transparent", "value": null},
+                {"color": "red", "value": 85},
+                {"color": "yellow", "value": 90},
+                {"color": "green", "value": 95}
+              ]
+            }
+          }
+        },
+        "options": {
+          "tooltip": {
+            "mode": "single",
+            "sort": "none"
+          },
+          "legend": {
+            "displayMode": "visible",
+            "placement": "bottom",
+            "calcs": ["last", "mean", "max"],
+            "values": true
+          }
+        }
+      },
+      {
+        "id": 6,
+        "title": "ðŸ“Š Daily Testing Volume",
+        "description": "Number of components tested each day - Shows lab capacity and consistency",
+        "type": "timeseries",
+        "gridPos": {"h": 10, "w": 12, "x": 12, "y": 8},
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Daily Component Volume",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "continuous-BlPu"
+            },
+            "custom": {
+              "drawStyle": "bars",
+              "barAlignment": 0,
+              "fillOpacity": 80
+            },
+            "unit": "short",
+            "decimals": 0,
+            "min": 0
+          }
+        },
+        "options": {
+          "tooltip": {
+            "mode": "single"
+          },
+          "legend": {
+            "displayMode": "visible",
+            "placement": "bottom",
+            "calcs": ["sum", "mean"],
+            "values": true
+          }
+        }
+      },
+      {
+        "id": 7,
+        "title": "ðŸ† Supplier Quality Ranking",
+        "description": "Which suppliers consistently deliver the highest quality components",
+        "type": "bargauge",
+        "gridPos": {"h": 8, "w": 12, "x": 0, "y": 18},
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Yageo Pass Rate",
+            "refId": "A"
+          },
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Murata Pass Rate",
+            "refId": "B"
+          },
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "TDK Pass Rate",
+            "refId": "C"
+          },
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Samsung Pass Rate",
+            "refId": "D"
+          },
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Vishay Pass Rate",
+            "refId": "E"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "thresholds"
+            },
+            "thresholds": {
+              "steps": [
+                {"color": "red", "value": 0},
+                {"color": "orange", "value": 80},
+                {"color": "yellow", "value": 90},
+                {"color": "green", "value": 95}
+              ]
+            },
+            "unit": "percent",
+            "min": 80,
+            "max": 100,
+            "decimals": 1
+          }
+        },
+        "options": {
+          "orientation": "horizontal",
+          "reduceOptions": {
+            "values": false,
+            "calcs": ["lastNotNull"],
+            "fields": ""
+          },
+          "displayMode": "gradient"
+        }
+      },
+      {
+        "id": 8,
+        "title": "ðŸ“‹ Business Summary",
+        "type": "text",
+        "gridPos": {"h": 8, "w": 12, "x": 12, "y": 18},
+        "options": {
+          "content": "# ðŸ“Š Key Performance Indicators\n\n## âœ… Quality Metrics\n- **Pass Rate:** 90.15% (Target: >90%)  \n- **Industry Benchmark:** 85% average  \n- **MatriqGo Advantage:** +5.15% above industry  \n\n## ðŸ­ Operational Excellence\n- **Daily Capacity:** 4,000+ components  \n- **Zero-MOQ Policy:** Any quantity accepted  \n- **Individual Testing:** 100% components verified  \n- **Supplier Partners:** 5 premium manufacturers  \n\n## ðŸ’¼ Customer Benefits\n- **Risk Reduction:** Pre-tested components  \n- **Cost Savings:** Buy only what you need  \n- **Project Acceleration:** No component failures  \n- **Data Transparency:** Real-time quality insights  \n\n**ðŸŽ¯ Result:** Higher project success, lower inventory costs, faster time-to-market",
+          "mode": "markdown"
+        }
+      },
+      {
+        "id": 9,
+        "title": "ðŸŒ¡ï¸ Environmental Conditions",
+        "description": "Lab environment monitoring - Ensures consistent test conditions",
+        "type": "timeseries",
+        "gridPos": {"h": 8, "w": 24, "x": 0, "y": 26},
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Average Temperature",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "continuous-RdYlGn"
+            },
+            "custom": {
+              "drawStyle": "line",
+              "lineInterpolation": "smooth",
+              "lineWidth": 2,
+              "fillOpacity": 10
+            },
+            "unit": "celsius",
+            "decimals": 1,
+            "min": 20,
+            "max": 30
+          }
+        },
+        "options": {
+          "tooltip": {
+            "mode": "multi"
+          },
+          "legend": {
+            "displayMode": "visible",
+            "placement": "bottom"
+          }
+        }
+      }
+    ],
+    "annotations": {
+      "list": [
+        {
+          "name": "Quality Alerts",
+          "datasource": {
+            "type": "grafana-simple-json-datasource",
+            "uid": "matriqgo-api"
+          },
+          "enable": true,
+          "iconColor": "red",
+          "lineColor": "red",
+          "query": "Pass Rate Below 90%"
+        }
+      ]
+    },
+    "templating": {
+      "list": []
+    }
+  },
+  "overwrite": true
+}

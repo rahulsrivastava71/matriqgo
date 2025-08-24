@@ -1,0 +1,90 @@
+{
+  "dashboard": {
+    "id": null,
+    "uid": "matriqgo-main",
+    "title": "MatriqGo Component Testing Dashboard",
+    "tags": ["matriqgo", "testing", "quality"],
+    "timezone": "browser",
+    "refresh": "30s",
+    "time": {
+      "from": "now-30d",
+      "to": "now"
+    },
+    "panels": [
+      {
+        "id": 1,
+        "title": "Overall Pass Rate",
+        "type": "stat",
+        "gridPos": {"h": 8, "w": 8, "x": 0, "y": 0},
+        "targets": [
+          {
+            "datasource": {"type": "influxdb", "uid": "MatriqGo-InfluxDB"},
+            "query": "from(bucket: \"component-testing\") |> range(start: -30d) |> filter(fn: (r) => r._measurement == \"component_test\") |> filter(fn: (r) => r.pass_fail == \"PASS\") |> count() / from(bucket: \"component-testing\") |> range(start: -30d) |> filter(fn: (r) => r._measurement == \"component_test\") |> count() * 100",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "unit": "percent",
+            "thresholds": {
+              "steps": [
+                {"color": "red", "value": 0},
+                {"color": "yellow", "value": 85},
+                {"color": "green", "value": 95}
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": 2,
+        "title": "Components Tested Today",
+        "type": "stat",
+        "gridPos": {"h": 8, "w": 8, "x": 8, "y": 0},
+        "targets": [
+          {
+            "datasource": {"type": "influxdb", "uid": "MatriqGo-InfluxDB"},
+            "query": "from(bucket: \"component-testing\") |> range(start: -1d) |> filter(fn: (r) => r._measurement == \"component_test\") |> count()",
+            "refId": "B"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "unit": "short"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "title": "Average Temperature",
+        "type": "stat",
+        "gridPos": {"h": 8, "w": 8, "x": 16, "y": 0},
+        "targets": [
+          {
+            "datasource": {"type": "influxdb", "uid": "MatriqGo-InfluxDB"},
+            "query": "from(bucket: \"component-testing\") |> range(start: -1d) |> filter(fn: (r) => r._measurement == \"component_test\") |> filter(fn: (r) => r._field == \"temperature_c\") |> mean()",
+            "refId": "C"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "unit": "celsius"
+          }
+        }
+      },
+      {
+        "id": 4,
+        "title": "Pass Rate Trend (30 Days)",
+        "type": "timeseries",
+        "gridPos": {"h": 10, "w": 24, "x": 0, "y": 8},
+        "targets": [
+          {
+            "datasource": {"type": "influxdb", "uid": "MatriqGo-InfluxDB"},
+            "query": "from(bucket: \"component-testing\") |> range(start: -30d) |> filter(fn: (r) => r._measurement == \"component_test\") |> group(columns: [\"pass_fail\"]) |> aggregateWindow(every: 1d, fn: count) |> yield()",
+            "refId": "A"
+          }
+        ]
+      }
+    ]
+  }
+}

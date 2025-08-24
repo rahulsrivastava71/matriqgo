@@ -1,0 +1,411 @@
+{
+  "dashboard": {
+    "id": null,
+    "uid": "matriqgo-advanced-dashboard",
+    "title": "MatriqGo Advanced Quality Dashboard",
+    "description": "Interactive component testing dashboard with filtering by supplier, component type, and batch",
+    "tags": ["matriqgo", "quality", "advanced"],
+    "timezone": "browser",
+    "schemaVersion": 30,
+    "version": 1,
+    "refresh": "30s",
+    "time": {
+      "from": "now-30d",
+      "to": "now"
+    },
+    "templating": {
+      "list": [
+        {
+          "name": "supplier",
+          "type": "custom",
+          "label": "Supplier",
+          "description": "Filter by supplier",
+          "query": "All,Yageo,Murata,TDK,Samsung,Vishay",
+          "current": {
+            "value": "All",
+            "text": "All"
+          },
+          "options": [
+            {"text": "All", "value": "All"},
+            {"text": "Yageo", "value": "Yageo"},
+            {"text": "Murata", "value": "Murata"},
+            {"text": "TDK", "value": "TDK"},
+            {"text": "Samsung", "value": "Samsung"},
+            {"text": "Vishay", "value": "Vishay"}
+          ],
+          "includeAll": false,
+          "multi": false
+        },
+        {
+          "name": "component_type",
+          "type": "custom",
+          "label": "Component Type",
+          "description": "Filter by component type",
+          "query": "All,resistor,capacitor,inductor",
+          "current": {
+            "value": "All",
+            "text": "All"
+          },
+          "options": [
+            {"text": "All", "value": "All"},
+            {"text": "Resistor", "value": "resistor"},
+            {"text": "Capacitor", "value": "capacitor"},
+            {"text": "Inductor", "value": "inductor"}
+          ],
+          "includeAll": false,
+          "multi": false
+        }
+      ]
+    },
+    "panels": [
+      {
+        "id": 1,
+        "title": "Quality Score - $supplier $component_type",
+        "description": "Overall component quality with applied filters",
+        "type": "stat",
+        "gridPos": {"h": 8, "w": 6, "x": 0, "y": 0},
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Overall Pass Rate",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "thresholds"
+            },
+            "thresholds": {
+              "steps": [
+                {"color": "red", "value": 0},
+                {"color": "orange", "value": 70},
+                {"color": "yellow", "value": 85},
+                {"color": "green", "value": 90},
+                {"color": "dark-green", "value": 95}
+              ]
+            },
+            "unit": "percent",
+            "min": 0,
+            "max": 100,
+            "decimals": 1
+          }
+        },
+        "options": {
+          "colorMode": "background",
+          "graphMode": "none",
+          "justifyMode": "center",
+          "textMode": "value_and_name",
+          "reduceOptions": {
+            "values": false,
+            "calcs": ["lastNotNull"]
+          }
+        }
+      },
+      {
+        "id": 2,
+        "title": "Components Tested",
+        "description": "Total components matching current filters",
+        "type": "stat",
+        "gridPos": {"h": 8, "w": 6, "x": 6, "y": 0},
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Daily Component Volume",
+            "refId": "B"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "thresholds"
+            },
+            "thresholds": {
+              "steps": [
+                {"color": "blue", "value": 0},
+                {"color": "green", "value": 100},
+                {"color": "super-light-green", "value": 1000}
+              ]
+            },
+            "unit": "short",
+            "decimals": 0
+          }
+        },
+        "options": {
+          "colorMode": "background",
+          "graphMode": "area",
+          "justifyMode": "center",
+          "textMode": "value_and_name",
+          "reduceOptions": {
+            "values": false,
+            "calcs": ["sum"]
+          }
+        }
+      },
+      {
+        "id": 3,
+        "title": "Lab Temperature",
+        "description": "Average testing temperature",
+        "type": "stat",
+        "gridPos": {"h": 8, "w": 6, "x": 12, "y": 0},
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Average Temperature",
+            "refId": "C"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "thresholds"
+            },
+            "thresholds": {
+              "steps": [
+                {"color": "blue", "value": 0},
+                {"color": "green", "value": 20},
+                {"color": "yellow", "value": 28},
+                {"color": "red", "value": 32}
+              ]
+            },
+            "unit": "celsius",
+            "decimals": 1
+          }
+        },
+        "options": {
+          "colorMode": "background",
+          "textMode": "value_and_name",
+          "reduceOptions": {
+            "values": false,
+            "calcs": ["mean"]
+          }
+        }
+      },
+      {
+        "id": 4,
+        "title": "Filter Controls",
+        "type": "text",
+        "gridPos": {"h": 8, "w": 6, "x": 18, "y": 0},
+        "options": {
+          "content": "# ðŸŽ¯ Dashboard Filters\n\n**Current Selection:**\n- **Supplier:** $supplier\n- **Component:** $component_type\n\n---\n\n## ðŸ“Š How to Use:\n1. **Select Supplier** from dropdown above\n2. **Select Component Type** from dropdown\n3. **All charts update** with filtered data\n4. **Change time range** using time picker\n\n---\n\n## ðŸ“ˆ Data Scope:\n- **Pass Rate:** Quality for selected filters\n- **Volume:** Count of matching components  \n- **Trends:** Historical data with filters applied\n- **Suppliers:** Performance comparison\n\n**ðŸ”„ Auto-refresh:** Every 30 seconds",
+          "mode": "markdown"
+        }
+      },
+      {
+        "id": 5,
+        "title": "Quality Trend Over Time - $supplier $component_type",
+        "description": "Pass rate trend with applied filters",
+        "type": "timeseries",
+        "gridPos": {"h": 10, "w": 12, "x": 0, "y": 8},
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Overall Pass Rate",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "palette-classic"
+            },
+            "custom": {
+              "drawStyle": "line",
+              "lineInterpolation": "smooth",
+              "lineWidth": 3,
+              "fillOpacity": 20,
+              "gradientMode": "opacity"
+            },
+            "unit": "percent",
+            "min": 80,
+            "max": 100,
+            "decimals": 1
+          }
+        },
+        "options": {
+          "tooltip": {
+            "mode": "multi",
+            "sort": "none"
+          },
+          "legend": {
+            "displayMode": "visible",
+            "placement": "bottom",
+            "calcs": ["last", "mean", "max"],
+            "values": true
+          }
+        }
+      },
+      {
+        "id": 6,
+        "title": "Daily Testing Volume - $supplier $component_type",
+        "description": "Components tested per day with filters",
+        "type": "timeseries",
+        "gridPos": {"h": 10, "w": 12, "x": 12, "y": 8},
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Daily Component Volume",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "continuous-BlPu"
+            },
+            "custom": {
+              "drawStyle": "bars",
+              "barAlignment": 0,
+              "fillOpacity": 80
+            },
+            "unit": "short",
+            "decimals": 0,
+            "min": 0
+          }
+        },
+        "options": {
+          "tooltip": {
+            "mode": "single"
+          },
+          "legend": {
+            "displayMode": "visible",
+            "placement": "bottom",
+            "calcs": ["sum", "mean"],
+            "values": true
+          }
+        }
+      },
+      {
+        "id": 7,
+        "title": "Supplier Performance Comparison",
+        "description": "Pass rates by supplier (ignores supplier filter to show comparison)",
+        "type": "timeseries",
+        "gridPos": {"h": 10, "w": 12, "x": 0, "y": 18},
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Supplier Pass Rate",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "palette-classic"
+            },
+            "custom": {
+              "drawStyle": "line",
+              "lineInterpolation": "smooth",
+              "lineWidth": 2,
+              "fillOpacity": 10
+            },
+            "unit": "percent",
+            "min": 80,
+            "max": 100,
+            "decimals": 1
+          }
+        },
+        "options": {
+          "tooltip": {
+            "mode": "multi"
+          },
+          "legend": {
+            "displayMode": "visible",
+            "placement": "right",
+            "calcs": ["last", "mean"],
+            "values": true
+          }
+        }
+      },
+      {
+        "id": 8,
+        "title": "Component Type Performance",
+        "description": "Pass rates by component type (ignores component filter)",
+        "type": "timeseries",
+        "gridPos": {"h": 10, "w": 12, "x": 12, "y": 18},
+        "targets": [
+          {
+            "datasource": {
+              "type": "grafana-simple-json-datasource",
+              "uid": "matriqgo-api"
+            },
+            "target": "Component Type Pass Rate",
+            "refId": "A"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "color": {
+              "mode": "palette-classic"
+            },
+            "custom": {
+              "drawStyle": "line",
+              "lineInterpolation": "smooth",
+              "lineWidth": 2,
+              "fillOpacity": 15
+            },
+            "unit": "percent",
+            "min": 80,
+            "max": 100,
+            "decimals": 1
+          }
+        },
+        "options": {
+          "tooltip": {
+            "mode": "multi"
+          },
+          "legend": {
+            "displayMode": "visible",
+            "placement": "right",
+            "calcs": ["last", "mean"],
+            "values": true
+          }
+        }
+      },
+      {
+        "id": 9,
+        "title": "Summary Statistics",
+        "type": "text",
+        "gridPos": {"h": 8, "w": 24, "x": 0, "y": 28},
+        "options": {
+          "content": "# ðŸ“Š MatriqGo Testing Lab - Live Dashboard\n\n## ðŸŽ¯ Current Filter Selection:\n- **Supplier Filter:** $supplier  \n- **Component Filter:** $component_type\n- **Time Range:** $__from to $__to\n\n## ðŸ“ˆ Key Performance Indicators:\n- **Overall Quality:** Charts show pass rates for your selected filters\n- **Testing Volume:** Daily component testing capacity and trends\n- **Supplier Intelligence:** Compare quality across different manufacturers\n- **Component Analysis:** Performance differences between resistors, capacitors, inductors\n\n## ðŸ”§ Interactive Features:\n- **Real-time Filtering:** Use dropdowns at top to filter all data\n- **Time Navigation:** Use time picker to focus on specific periods\n- **Auto Refresh:** Dashboard updates every 30 seconds with new data\n- **Hover Details:** Hover over chart points for detailed information\n\n## ðŸ’¼ Business Value:\nâœ… **Data-Driven Decisions:** Choose suppliers based on quality metrics  \nâœ… **Risk Mitigation:** Identify quality trends before they impact projects  \nâœ… **Inventory Optimization:** Buy from high-performing suppliers  \nâœ… **Cost Efficiency:** Zero-MOQ policy + quality assurance = optimal procurement  \n\n**ðŸŒ API Access:** http://localhost:8080/summary | **ðŸ“ž Contact:** demo@matriqgo.com",
+          "mode": "markdown"
+        }
+      }
+    ],
+    "annotations": {
+      "list": [
+        {
+          "name": "Quality Alerts",
+          "datasource": {
+            "type": "grafana-simple-json-datasource",
+            "uid": "matriqgo-api"
+          },
+          "enable": true,
+          "iconColor": "red",
+          "lineColor": "red",
+          "query": "Pass Rate Below 90%"
+        }
+      ]
+    }
+  },
+  "overwrite": true
+}

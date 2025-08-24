@@ -1,0 +1,39 @@
+version: '3.8'
+
+services:
+  influxdb:
+    image: docker.io/influxdb:2.7
+    container_name: matriqgo-influxdb
+    ports:
+      - "8086:8086"
+    environment:
+      - DOCKER_INFLUXDB_INIT_MODE=setup
+      - DOCKER_INFLUXDB_INIT_USERNAME=admin
+      - DOCKER_INFLUXDB_INIT_PASSWORD=matriqgo123
+      - DOCKER_INFLUXDB_INIT_ORG=matriqgo
+      - DOCKER_INFLUXDB_INIT_BUCKET=component-testing
+      - DOCKER_INFLUXDB_INIT_ADMIN_TOKEN=matriqgo-super-secret-auth-token
+    volumes:
+      - influxdb-data:/var/lib/influxdb2:Z
+      - influxdb-config:/etc/influxdb2:Z
+    restart: unless-stopped
+
+  grafana:
+    image: docker.io/grafana/grafana:10.0.0
+    container_name: matriqgo-grafana
+    ports:
+      - "3000:3000"
+    environment:
+      - GF_SECURITY_ADMIN_PASSWORD=matriqgo123
+      - GF_INSTALL_PLUGINS=grafana-simple-json-datasource
+    volumes:
+      - grafana-data:/var/lib/grafana:Z
+      - ./grafana-config:/etc/grafana/provisioning:Z
+    depends_on:
+      - influxdb
+    restart: unless-stopped
+
+volumes:
+  influxdb-data:
+  influxdb-config:
+  grafana-data:

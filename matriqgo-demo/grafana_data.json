@@ -1,0 +1,1624 @@
+{
+  "data": [
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          91.14,
+          1753401600000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          925.0,
+          1753401600000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          24.99,
+          1753401600000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          45.24,
+          1753401600000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          1.0,
+          1753401600000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          1.0,
+          1753401600000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          89.83,
+          1753488000000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          8012.0,
+          1753488000000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.0,
+          1753488000000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          44.97,
+          1753488000000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          8.0,
+          1753488000000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          3.0,
+          1753488000000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          89.89,
+          1753660800000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          4016.0,
+          1753660800000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.0,
+          1753660800000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          45.04,
+          1753660800000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          4.0,
+          1753660800000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          2.0,
+          1753660800000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          91.08,
+          1753747200000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          4655.0,
+          1753747200000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.0,
+          1753747200000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          44.98,
+          1753747200000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          5.0,
+          1753747200000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          4.0,
+          1753747200000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          88.48,
+          1753833600000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          1831.0,
+          1753833600000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          24.91,
+          1753833600000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          45.17,
+          1753833600000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          2.0,
+          1753833600000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          1.0,
+          1753833600000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          90.17,
+          1753920000000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          4048.0,
+          1753920000000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.0,
+          1753920000000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          44.97,
+          1753920000000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          4.0,
+          1753920000000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          3.0,
+          1753920000000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          91.19,
+          1754006400000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          4870.0,
+          1754006400000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.0,
+          1754006400000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          45.08,
+          1754006400000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          5.0,
+          1754006400000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          3.0,
+          1754006400000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          90.76,
+          1754092800000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          4255.0,
+          1754092800000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.02,
+          1754092800000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          44.96,
+          1754092800000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          4.0,
+          1754092800000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          4.0,
+          1754092800000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          91.03,
+          1754179200000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          2732.0,
+          1754179200000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.03,
+          1754179200000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          45.33,
+          1754179200000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          3.0,
+          1754179200000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          3.0,
+          1754179200000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          90.77,
+          1754265600000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          5485.0,
+          1754265600000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          24.97,
+          1754265600000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          44.93,
+          1754265600000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          5.0,
+          1754265600000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          4.0,
+          1754265600000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          88.12,
+          1754352000000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          1195.0,
+          1754352000000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          24.99,
+          1754352000000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          45.18,
+          1754352000000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          1.0,
+          1754352000000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          1.0,
+          1754352000000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          90.61,
+          1754438400000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          4376.0,
+          1754438400000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.06,
+          1754438400000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          45.44,
+          1754438400000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          4.0,
+          1754438400000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          3.0,
+          1754438400000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          89.64,
+          1754524800000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          6885.0,
+          1754524800000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          24.96,
+          1754524800000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          44.91,
+          1754524800000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          7.0,
+          1754524800000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          4.0,
+          1754524800000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          89.23,
+          1754611200000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          4067.0,
+          1754611200000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.01,
+          1754611200000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          44.93,
+          1754611200000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          4.0,
+          1754611200000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          2.0,
+          1754611200000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          89.36,
+          1754697600000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          3159.0,
+          1754697600000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.04,
+          1754697600000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          45.16,
+          1754697600000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          3.0,
+          1754697600000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          2.0,
+          1754697600000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          91.98,
+          1754784000000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          4001.0,
+          1754784000000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.02,
+          1754784000000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          44.66,
+          1754784000000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          4.0,
+          1754784000000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          3.0,
+          1754784000000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          91.27,
+          1754870400000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          3906.0,
+          1754870400000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.02,
+          1754870400000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          44.96,
+          1754870400000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          4.0,
+          1754870400000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          3.0,
+          1754870400000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          89.91,
+          1754956800000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          4173.0,
+          1754956800000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.0,
+          1754956800000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          45.0,
+          1754956800000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          4.0,
+          1754956800000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          3.0,
+          1754956800000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          89.27,
+          1755043200000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          4044.0,
+          1755043200000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.01,
+          1755043200000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          44.98,
+          1755043200000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          4.0,
+          1755043200000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          3.0,
+          1755043200000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          90.06,
+          1755129600000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          2957.0,
+          1755129600000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          24.9,
+          1755129600000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          44.67,
+          1755129600000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          3.0,
+          1755129600000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          2.0,
+          1755129600000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          90.31,
+          1755216000000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          6121.0,
+          1755216000000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          24.96,
+          1755216000000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          45.13,
+          1755216000000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          6.0,
+          1755216000000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          4.0,
+          1755216000000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          88.28,
+          1755302400000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          2816.0,
+          1755302400000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          24.98,
+          1755302400000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          44.76,
+          1755302400000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          3.0,
+          1755302400000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          2.0,
+          1755302400000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          89.22,
+          1755388800000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          6048.0,
+          1755388800000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.0,
+          1755388800000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          45.06,
+          1755388800000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          6.0,
+          1755388800000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          4.0,
+          1755388800000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          90.88,
+          1755475200000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          3027.0,
+          1755475200000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.01,
+          1755475200000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          45.19,
+          1755475200000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          3.0,
+          1755475200000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          3.0,
+          1755475200000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          90.07,
+          1755561600000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          6504.0,
+          1755561600000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          24.99,
+          1755561600000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          44.87,
+          1755561600000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          6.0,
+          1755561600000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          4.0,
+          1755561600000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          91.36,
+          1755648000000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          2084.0,
+          1755648000000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          24.94,
+          1755648000000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          44.97,
+          1755648000000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          2.0,
+          1755648000000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          2.0,
+          1755648000000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          89.61,
+          1755734400000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          5766.0,
+          1755734400000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          25.02,
+          1755734400000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          44.94,
+          1755734400000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          6.0,
+          1755734400000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          5.0,
+          1755734400000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          89.56,
+          1755820800000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          2835.0,
+          1755820800000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          24.9,
+          1755820800000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          44.94,
+          1755820800000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          3.0,
+          1755820800000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          2.0,
+          1755820800000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          90.8,
+          1755907200000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          4141.0,
+          1755907200000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          24.97,
+          1755907200000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          45.21,
+          1755907200000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          4.0,
+          1755907200000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          3.0,
+          1755907200000
+        ]
+      ]
+    },
+    {
+      "target": "Overall Pass Rate",
+      "datapoints": [
+        [
+          89.82,
+          1755993600000
+        ]
+      ]
+    },
+    {
+      "target": "Daily Component Volume",
+      "datapoints": [
+        [
+          4009.0,
+          1755993600000
+        ]
+      ]
+    },
+    {
+      "target": "Average Temperature",
+      "datapoints": [
+        [
+          24.93,
+          1755993600000
+        ]
+      ]
+    },
+    {
+      "target": "Average Humidity",
+      "datapoints": [
+        [
+          45.0,
+          1755993600000
+        ]
+      ]
+    },
+    {
+      "target": "Unique Batches",
+      "datapoints": [
+        [
+          4.0,
+          1755993600000
+        ]
+      ]
+    },
+    {
+      "target": "Suppliers Active",
+      "datapoints": [
+        [
+          4.0,
+          1755993600000
+        ]
+      ]
+    }
+  ]
+}
