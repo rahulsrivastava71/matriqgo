@@ -11,7 +11,7 @@ if [ ! -d "path/to/venv" ]; then
     echo "Creating virtual environment..."
     python3 -m venv matriqgo-venv
     source matriqgo-venv/bin/activate
-    pip install pandas numpy influxdb-client requests
+    pip install pandas numpy influxdb-client requests python-pptx
 else
     # Activate the existing virtual environment
     echo "Activating virtual environment..."
@@ -27,6 +27,6 @@ python -c "import pandas, numpy; print('Libraries available')" || {
 
 # Run the data pipeline
 echo "Running demo presentation..."
-python demo_presentation.py
+python create_matriqgo_ppt.py
 
 echo "Demo completed!"
