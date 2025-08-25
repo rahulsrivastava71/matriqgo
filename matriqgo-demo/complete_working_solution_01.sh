@@ -118,8 +118,8 @@ fi
 # Step 3: Start the fixed API server
 echo ""
 echo "3️⃣ Starting fixed API server..."
-if [ -f "api_server_fixed.py" ]; then
-    python3 api_server_fixed.py &
+if [ -f "api_server_fixed_01.py" ]; then
+    python3 api_server_fixed_01.py &
     API_PID=$!
     echo "   ✅ API server started (PID: $API_PID)"
     

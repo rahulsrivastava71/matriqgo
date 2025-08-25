@@ -190,6 +190,9 @@ open http://localhost:3000
 podman-compose down
 ```
 
+### check port conflicts
+    netstat -an | grep ":3000\|:8086\|:8080"
+
 ### Important Files Created
 - `matriqgo_testing.db` - SQLite database
 - `grafana_data.json` - Dashboard data

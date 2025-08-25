@@ -11,7 +11,7 @@ if [ ! -d "path/to/venv" ]; then
     echo "Creating virtual environment..."
     python3 -m venv matriqgo-venv
     source matriqgo-venv/bin/activate
-    pip install pandas numpy influxdb-client requests python-pptx
+    pip install pandas numpy influxdb-client requests python-pptx streamlit plotly
 else
     # Activate the existing virtual environment
     echo "Activating virtual environment..."
@@ -22,11 +22,11 @@ fi
 echo "Checking Python libraries..."
 python -c "import pandas, numpy; print('Libraries available')" || {
     echo "Libraries not found. Installing..."
-    pip install pandas numpy influxdb-client requests openpyxl xlrd pyarrow fastparquet
+    pip install pandas numpy influxdb-client requests openpyxl xlrd pyarrow fastparquet streamlit plotly
 }
 
 # Run the data pipeline
 echo "Running demo presentation..."
-python create_matriqgo_ppt.py
+python streamlit_dashboard.py
 
 echo "Demo completed!"
